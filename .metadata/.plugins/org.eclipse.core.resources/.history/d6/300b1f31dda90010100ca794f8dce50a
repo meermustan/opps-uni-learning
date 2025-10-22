@@ -1,0 +1,31 @@
+package DBS;
+
+public class Power04 {
+	
+	boolean checkPower(int num) {
+		int i = 1; 
+		int powerValue = (int) Math.pow(i, 4);
+		while (powerValue < num) {
+			System.out.print(i);
+			if(i>num) {
+				return false;
+			}
+			if(powerValue == num) {
+				System.out.print("It's power of four" + true);	
+				return true;
+			}
+			i = i + 1;
+			powerValue = (int) Math.pow(i, 4);
+		}
+		return false;
+	}
+
+	public static void main(String[] args) {
+		int num = 64;
+		Power04 s = new Power04();
+		boolean result = s.checkPower(num);
+		System.out.print(result);
+		System.out.print("Number is power or 4 is: "+result);
+	}
+
+}

@@ -1,0 +1,20 @@
+package DBS;
+
+public class Student {
+	String name = "Rooma";
+	int age = 19;
+	
+	void print() {
+		System.out.println(name);
+	}
+	
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Student s = new Student();
+		s.name = "Rooma ❤️ Loves Meer";
+		s.print();
+//		System.out.print(s.name);
+//		System.out.println(s.age);
+	}
+
+}

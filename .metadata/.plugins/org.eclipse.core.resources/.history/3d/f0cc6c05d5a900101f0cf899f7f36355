@@ -1,0 +1,13 @@
+package DBS;
+
+import java.util.Scanner;
+
+public class Product05 {
+	public static void main(String[] args) {
+		Scanner scanner = new Scanner(System.in);
+		int a = scanner.nextInt(0);
+		int b = scanner.nextInt(0);
+		System.out.print(a);
+		
+	}
+}

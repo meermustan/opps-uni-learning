@@ -1,0 +1,40 @@
+package DBS;
+
+public class PrimeSum21 {
+
+    public static void main(String[] args) {
+        int n = 0;
+        int sumOfPrimes = calculatePrimeSum(n);
+        System.out.println("Sum of prime numbers up to " + n + ": " + sumOfPrimes);
+    }
+
+    public static int calculatePrimeSum(int n) {
+        int sum = 0;
+//        for (int i = 2; i <= n; i++) {
+//            if (isPrime(i)) {
+//                sum += i;
+//            }
+//        }
+        int i = 0;
+        while(n < 100) {
+        	if(isPrime(i)) {
+        		sum += i;
+        		n++;
+        	}
+        	i++;
+        }
+        return sum;
+    }
+    
+    public static boolean isPrime(int number) {
+        if (number <= 1) {
+            return false;
+        }
+        for (int i = 2; i <= Math.sqrt(number); i++) {
+            if (number % i == 0) {
+                return false;
+            }
+        }
+        return true; 
+    }
+}

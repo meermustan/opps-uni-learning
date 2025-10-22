@@ -1,0 +1,15 @@
+package DBS;
+
+public class AreaCircle10 {
+
+	public static void main(String[] args) {
+		float r = (float) 7.5;
+		double para = 2 * (22/7) * r;
+		double area = (22/7) * (r*r);
+//		Perimeter of circle is 2 pai r
+//		Area of circle is pai r square
+	    System.out.println("Perameter : "+ para);
+		System.out.println("Area : "+ area);
+	}
+
+}

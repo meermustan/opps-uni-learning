@@ -1,0 +1,16 @@
+package DBS;
+
+import java.time.LocalTime;
+import java.time.format.DateTimeFormatter;
+
+public class TimeFormat11 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		LocalTime now = LocalTime.now();
+		DateTimeFormatter formatter = DateTimeFormatter.ofPattern("yyyy/MM/dd HH:mm:ss.SSS");
+		String formmatedDateTime = now.format(formatter);
+		System.out.print(formmatedDateTime);
+	}
+
+}

@@ -1,0 +1,20 @@
+package DBS;
+
+import java.util.ArrayList;
+
+public class TitleCase18 {
+
+	public static void main(String[] args) {
+		String i = "The Quick Brown Fox Jumps Over The Lazy Dog.";
+		String[] parts = i.split(" ");
+		for (String part : parts) {
+			part = part.toUpperCase();
+		}
+		String finalized = parts.toString();
+		for (String string : parts) {
+			System.out.print(string);
+		}
+
+	}
+
+}

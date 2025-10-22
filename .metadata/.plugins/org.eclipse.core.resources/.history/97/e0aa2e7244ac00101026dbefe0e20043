@@ -1,0 +1,13 @@
+package DBS;
+
+public class ReverseWord20 {
+
+	public static void main(String[] args) {
+		String i = "dsaf";
+		for (int j = 0; j < i.length(); j++) {
+			System.out.print(i.substring(0, j));
+		}
+
+	}
+
+}

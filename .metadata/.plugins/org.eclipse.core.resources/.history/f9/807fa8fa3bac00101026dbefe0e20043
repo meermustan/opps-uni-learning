@@ -1,0 +1,21 @@
+package DBS;
+
+import java.util.Scanner;
+
+public class Factors17 {
+
+	public static void main(String[] args) {
+		Scanner s = new Scanner(System.in);
+		int a = s.nextInt();
+		int count = 1;
+		for (int i = 0; i < a/2; i++) {
+			if(i % a == 0) {
+				count++;
+			}
+		}
+		count++;
+		System.out.print("The factor of " + a + " are : " + count);
+
+	}
+
+}
